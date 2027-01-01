@@ -1,0 +1,19 @@
+# Python virtual environment and caches
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# Local SQLite database and sidecar files
+/data/ledger.sqlite3
+/data/ledger.sqlite3-wal
+/data/ledger.sqlite3-shm
+/data/ledger.sqlite3-journal
+
+# macOS metadata
+.DS_Store
